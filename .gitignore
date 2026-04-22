@@ -29,3 +29,7 @@ TestResults/
 
 # Publish output
 publish/
+
+# Settings files
+appsettings.*.json
+appsettings.Development.json
